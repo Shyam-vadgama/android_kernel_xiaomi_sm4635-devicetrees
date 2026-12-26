@@ -35,9 +35,9 @@
 		reg = <0x0 0x84000000 0x0 0x1900000>;
 	};
 
-	adsp_mem: adsp_region@85900000 {
+	adsp_mem: adsp_region@92000000 {
 		no-map;
-		reg = <0x0 0x85900000 0x0 0x1e00000>;
+		reg = <0x0 0x92000000 0x0 0x2600000>;
 	};
 
 	video_mem: video_region@87700000 {
@@ -91,7 +91,7 @@
 
 	trusted_apps_mem: trusted_apps_region@c5100000 {
 		no-map;
-		reg = <0x0 0xc5100000 0x0 0x2100000>;
+		reg = <0x0 0xc5100000 0x0 0x6000000>;
 	};
 
 };
